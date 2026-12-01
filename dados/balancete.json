@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "exercicio": "2026",
- "ultima_varredura": "2026-12-01T14:39:39",
+ "ultima_varredura": "2026-12-01T18:34:02",
  "ultima_publicacao": null,
  "emendas": {
   "2041": {
@@ -1314,22 +1314,22 @@
    "despesa": "1043",
    "despesa_funcional": "1 . 2006 . 27 . 812 . 105 . 1.24 . 0 . 339000",
    "valor_emissao": 13829.1,
-   "valor_anulado": 0.0,
-   "data_anulacao": null,
+   "valor_anulado": 13829.1,
+   "data_anulacao": "2026-12-01",
    "objeto": "DESTINADO AO PROGRAMA DESTINADO A MULHER EMENDA 20211: materiais de artesanato para os grupos do PAM - barbante cru (196 rolos), tecido para patchwork (285 un), linha para crochê/tricô (120 un), fio de lã para tricô (400 un), barbante colorido (80 rolos) e outros. Licitação compartilhada CINCATARINA, Pregão Eletrônico Nº 0072/2025, Solicitação de Fornecimento Nº 1583/2026.",
    "objeto_completo": "DESTINADO AO PROGRAMA DESTINADO A MULHER EMENDA 20211: 196,00 ROLO DE BARBANTE CRU FABRICADO EM 100% ALGODÃO. DISPONÍVEL NOS PADRÕES DE NUMERAÇÃO 4, 6 E 8. ROLO CONTENDO NO MÍNIMO 700G. NA CONTRATAÇÃO SERÁ INFORMADA A NUMERAÇÃO QUE DEVERÁ SER FORNECIDA. DEVENDO ESTAR DISPONÍVEL DURANTE TODA A VIGÊNCIA DA ATA DE REGISTRO DE PREÇOS. (CIN31953); 285,00 UNIDADE DE TECIDO PARA PATCHWORK COM ESTAMPAS E DESENHOS VARIADOS. LARGURA MÍNIMA DE 100CM E COMPRIMENTO MÍNIMO DE 50CM. DISPONÍVEL EM NO MÍNIMO 5 ESTAMPAS DIFERENTES. NA CONTRATAÇÃO SERÁ INFORMADA A ESTAMPA QUE DEVERÁ SER FORNECIDA DEVENDO ESTAR DISPONÍVEL DURANTE TODA A VIGÊNCIA DA ATA DE REGISTRO DE PREÇOS. (CIN32091); 120,00 UNIDADE DE LINHA PARA CROCHÊ E TRICÔ. MERCERIZADA. FABRICADA EM 100% ALGODÃO. COM 1000 METROS DE COMPRIMENTO. DISPONÍVEL EM NO MÍNIMO 10 CORES SENDO OBRIGATÓRIO AS CORES PRETO E BRANCO. NA CONTRATAÇÃO SERÁ INFORMADA A COR QUE DEVERÁ SER FORNECIDA DEVENDO ESTAR DISPONÍVEL DURANTE TODA A VIGÊNCIA DA ATA DE REGISTRO DE PREÇOS. (CIN32036); 400,00 UNIDADE DE FIO DE LÃ PARA TRICÔ. NOVELO COM NO MÍNIMO 40G. DISPONÍVEL EM NO MÍNIMO 5 CORES. NA CONTRATAÇÃO SERÁ INFORMADA A COR QUE DEVERÁ SER FORNECIDA DEVENDO ESTAR DISPONÍVEL DURANTE TODA A VIGÊNCIA DA ATA DE REGISTRO DE PREÇOS. (CIN31999); 80,00 ROLO DE BARBANTE COLORIDO FABRICADO COM NO MÍNIMO 85% ALGODÃO. ROLO CONTENDO NO MÍNIMO 700G. DISPONÍVEL NOS PADRÕES DE NUMERAÇÃO 4, 6 E 8 E EM NO MÍNIMO 5 CORES. NA CONTRATAÇÃO SERÁ INFORMADA A NUMERAÇÃO E A COR QUE DEVERÃO SER FORNECIDAS DEVENDO ESTAR DISPONÍVEIS DURANTE TODA A VIGÊNCIA DA ATA DE REGISTRO DE PREÇOS. (CIN31952); E OUTROS. LICITAÇÃO COMPARTILHADA REALIZADA PELO CONSÓRCIO PÚBLICO INTERFEDERATIVO NACIONAL - CINCATARINA, CNPJ Nº 12.075.748/0001-32 PROCESSO ADMINISTRATIVO LICITATÓRIO 000108/2025 - CINCATARINA, PREGÃO ELETRÔNICO Nº 0072/2025 - CINCATARINA, ATA DE REGISTRO DE PREÇO N° 0000/2025 - CINCATARINAARP26CIN000221 | MOP26CIN036755, SOLICITAÇÃO DE FORNECIMENTO Nº 1583/2026.",
    "credor": "RAUL SOSTER LTDA",
    "documentos": [],
    "totais": {
     "empenhado": 13829.1,
-    "anulado": 0.0,
+    "anulado": 13829.1,
     "em_liquidacao": 0.0,
     "liquidado": 0.0,
     "retido": 0.0,
     "pago": 0.0,
-    "a_liquidar": 13829.1,
+    "a_liquidar": 0.0,
     "a_pagar_liquidado": 0.0,
-    "a_pagar": 13829.1
+    "a_pagar": 0.0
    },
    "movimentos": [
     {
@@ -1339,9 +1339,17 @@
      "valor": 13829.1,
      "av_liquidacao": null,
      "estornada": null
+    },
+    {
+     "data": "2026-12-01",
+     "sequencia": "10229714",
+     "tipo": "anulacao",
+     "valor": 13829.1,
+     "av_liquidacao": null,
+     "estornada": null
     }
    ],
-   "assinatura": "881a5290c6f6d9bc",
+   "assinatura": "30348aab42648a14",
    "pdf": "empenho_9459.pdf",
    "pdf_emitido_em": "2026-12-01",
    "divergencias": [],
@@ -1354,22 +1362,22 @@
    "despesa": "1043",
    "despesa_funcional": "1 . 2006 . 27 . 812 . 105 . 1.24 . 0 . 339000",
    "valor_emissao": 15635.7,
-   "valor_anulado": 0.0,
-   "data_anulacao": null,
+   "valor_anulado": 15635.7,
+   "data_anulacao": "2026-12-01",
    "objeto": "DESTINADO AO GRUPO DE MULHERES EMENDA 20211: materiais de artesanato para os grupos do PAM, incluindo tecido etamine para ponto cruz (30 rolos, 100% algodão) e outros itens de mesma natureza. Licitação compartilhada CINCATARINA.",
    "objeto_completo": "DESTINADO AO GRUPO DE MULHERES EMENDA 20211: 30,00 ROLO DE TECIDO ETAMINE PARA PONTO CRUZ. FABRICADO EM 100% ALGODÃO, COR BRANCA. DIMENSÕES APROXIMADAS 1,4M DE LARGURA E 5M DE COMPRIMENTO. (CIN11524); 165,00 ROLO DE BARBANTE CRU FABRICADO EM 100% ALGODÃO. DISPONÍVEL NOS PADRÕES DE NUMERAÇÃO 4, 6 E 8. ROLO CONTENDO NO MÍNIMO 700G. NA CONTRATAÇÃO SERÁ INFORMADA A NUMERAÇÃO QUE DEVERÁ SER FORNECIDA. DEVENDO ESTAR DISPONÍVEL DURANTE TODA A VIGÊNCIA DA ATA DE REGISTRO DE PREÇOS. (CIN31953); 10,00 ROLO DE TECIDO DE PANO DE PRATO PARA TRABALHOS ARTESANAIS, FABRICADO EM 100% ALGODÃO. ROLO COM 50 METROS DE COMPRIMENTO E 70 CENTÍMETROS DE LARGURA. GRAMATURA MÍNIMA DE 130G/Mº. COR BRANCA. (CIN11497); 50,00 ROLO DE TECIDO DE ALGODÃO CRU, FABRICADO EM 100% ALGODÃO. DIMENSÕES APROXIMADAS DE 1,6M X 5M. (CIN21584); 88,00 ROLO DE BARBANTE COLORIDO FABRICADO COM NO MÍNIMO 85% ALGODÃO. ROLO CONTENDO NO MÍNIMO 700G. DISPONÍVEL NOS PADRÕES DE NUMERAÇÃO 4, 6 E 8 E EM NO MÍNIMO 5 CORES. NA CONTRATAÇÃO SERÁ INFORMADA A NUMERAÇÃO E A COR QUE DEVERÃO SER FORNECIDAS DEVENDO ESTAR DISPONÍVEIS DURANTE TODA A VIGÊNCIA DA ATA DE REGISTRO DE PREÇOS. (CIN31952); E OUTROS. LICITAÇÃO COMPARTILHADA REALIZADA PELO CONSÓRCIO PÚBLICO INTERFEDERATIVO NACIONAL - CINCATARINA, CNPJ Nº 12.075.748/0001-32 PROCESSO ADMINISTRATIVO LICITATÓRIO 000108/2025 - CINCATARINA, PREGÃO ELETRÔNICO Nº 0072/2025 - CINCATARINA, ATA DE REGISTRO DE PREÇO N° 0000/2025 - CINCATARINAARP26CIN000221 | MOP26CIN036755, SOLICITAÇÃO DE FORNECIMENTO Nº 1585/2026.",
    "credor": "RAUL SOSTER LTDA",
    "documentos": [],
    "totais": {
     "empenhado": 15635.7,
-    "anulado": 0.0,
+    "anulado": 15635.7,
     "em_liquidacao": 0.0,
     "liquidado": 0.0,
     "retido": 0.0,
     "pago": 0.0,
-    "a_liquidar": 15635.7,
+    "a_liquidar": 0.0,
     "a_pagar_liquidado": 0.0,
-    "a_pagar": 15635.7
+    "a_pagar": 0.0
    },
    "movimentos": [
     {
@@ -1379,9 +1387,17 @@
      "valor": 15635.7,
      "av_liquidacao": null,
      "estornada": null
+    },
+    {
+     "data": "2026-12-01",
+     "sequencia": "10229712",
+     "tipo": "anulacao",
+     "valor": 15635.7,
+     "av_liquidacao": null,
+     "estornada": null
     }
    ],
-   "assinatura": "ca14e78dd6b32a84",
+   "assinatura": "0b3e2c1547199e5d",
    "pdf": "empenho_9460.pdf",
    "pdf_emitido_em": "2026-12-01",
    "divergencias": [],
@@ -18525,5 +18541,5 @@
   "2057",
   "2071"
  ],
- "ultima_alteracao": "2026-12-01T13:43:35"
+ "ultima_alteracao": "2026-12-01T18:34:02"
 }
