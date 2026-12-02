@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "exercicio": "2026",
- "ultima_varredura": "2026-12-02T15:59:12",
+ "ultima_varredura": "2026-12-02T16:17:28",
  "ultima_publicacao": null,
  "emendas": {
   "2041": {
@@ -35,7 +35,9 @@
     "2900",
     "2899"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "2003": {
    "tce": "2003",
@@ -51,7 +53,9 @@
    "id_epublica": 9,
    "observacoes": [],
    "empenhos": [],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "2031": {
    "tce": "2031",
@@ -69,7 +73,9 @@
     "EMENDA ANULADA: no e-Pública o registro desta emenda está com situação \"Impedida\" desde 18/09/2026, com o motivo \"anulada\" conforme Decreto 12.465/2026 (memorando 21.679/2026). Nenhum empenho foi emitido. O valor previsto é mostrado apenas como referência e não entra nos totais de Valor Previsto e Saldo do índice."
    ],
    "empenhos": [],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": "Emenda anulada pelo Decreto 12.465/2026 - memorando 21.679/2026.",
+   "data_impedimento": "2026-09-18"
   },
   "2037": {
    "tce": "2037",
@@ -93,7 +99,9 @@
     "5606",
     "4407"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "2045": {
    "tce": "2045",
@@ -111,7 +119,9 @@
     "EMENDA ANULADA: no e-Pública o registro desta emenda está com situação \"Impedida\" desde 14/09/2026, com o motivo \"anulada\" conforme Decreto 12.461/2026. Nenhum empenho foi emitido. O valor previsto é mostrado apenas como referência e não entra nos totais de Valor Previsto e Saldo do índice."
    ],
    "empenhos": [],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": "ANULADA CONFORME DECRETO 12.461/2026.",
+   "data_impedimento": "2026-09-14"
   },
   "2062": {
    "tce": "2062",
@@ -129,7 +139,9 @@
     "EMENDA ANULADA: no e-Pública o registro desta emenda está com situação \"Impedida\" desde 18/09/2026, com o motivo \"anulada\" conforme Decreto 12.465/2026 (memorando 21.534/2026). Nenhum empenho foi emitido. O valor previsto é mostrado apenas como referência e não entra nos totais de Valor Previsto e Saldo do índice."
    ],
    "empenhos": [],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": "Anulação de emenda conforme Decreto 12.465/2026 - memorando 21.534/2026.",
+   "data_impedimento": "2026-09-18"
   },
   "2007": {
    "tce": "2007",
@@ -149,7 +161,9 @@
    "empenhos": [
     "8288"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "2011": {
    "tce": "2011",
@@ -167,7 +181,9 @@
    "empenhos": [
     "8227"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "2028": {
    "tce": "2028",
@@ -196,7 +212,9 @@
     "8229",
     "6694"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "2030": {
    "tce": "2030",
@@ -220,7 +238,9 @@
     "6714",
     "1506"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "2060": {
    "tce": "2060",
@@ -274,7 +294,9 @@
     "1504",
     "1470"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "2064": {
    "tce": "2064",
@@ -292,7 +314,9 @@
    "empenhos": [
     "8011"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "2076": {
    "tce": "2076",
@@ -317,7 +341,9 @@
     "8222",
     "2396"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "2077": {
    "tce": "2077",
@@ -344,7 +370,9 @@
     "1507",
     "1505"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "2078": {
    "tce": "2078",
@@ -362,7 +390,9 @@
     "EMENDA ANULADA: no e-Pública o registro desta emenda está com situação \"Impedida\" desde 14/09/2026, com o motivo \"anulada\" conforme Decreto 12.461/2026. Nenhum empenho foi emitido. O valor previsto é mostrado apenas como referência e não entra nos totais de Valor Previsto e Saldo do índice."
    ],
    "empenhos": [],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": "ANULADA CONFORME DECRETO 12.461/2026.",
+   "data_impedimento": "2026-09-14"
   },
   "2001": {
    "tce": "2001",
@@ -383,7 +413,9 @@
     "9448",
     "9372"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "2006": {
    "tce": "2006",
@@ -403,7 +435,9 @@
    "empenhos": [
     "8811"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "2008": {
    "tce": "2008",
@@ -421,7 +455,9 @@
     "EMENDA ANULADA: no e-Pública o registro desta emenda está com situação \"Impedida\". Motivo: Anulado conforme Decreto 12.550/2026. O valor previsto é mostrado apenas como referência e não entra nos totais de Valor Previsto e Saldo do índice. (Registrado automaticamente pelo bot em 17/11/2026.)"
    ],
    "empenhos": [],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": "Anulado conforme Decreto 12.550/2026",
+   "data_impedimento": "2026-11-11"
   },
   "2021": {
    "tce": "2021",
@@ -439,7 +475,9 @@
     "ERRO DE VINCULAÇÃO CORRIGIDO EM 19/08/2026: na consulta de 14/08/2026, o empenho 9448 (R$55.000,00, beneficiário ACHB) estava indevidamente vinculado a esta emenda (Atletismo), gerando saldo negativo de R$40.000,00. A Contabilidade da Prefeitura corrigiu a vinculação: o empenho 9448 passou a constar corretamente sob o TCE 2001 (ACHB Handebol). Esta emenda (Atletismo) permanece sem nenhum empenho emitido até o momento da consulta. Ver também TCE 2001."
    ],
    "empenhos": [],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "2049": {
    "tce": "2049",
@@ -459,7 +497,9 @@
    "empenhos": [
     "8829"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "2050": {
    "tce": "2050",
@@ -479,7 +519,9 @@
    "empenhos": [
     "9834"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "2052": {
    "tce": "2052",
@@ -497,7 +539,9 @@
    "empenhos": [
     "8807"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "2075": {
    "tce": "2075",
@@ -517,7 +561,9 @@
    "empenhos": [
     "8812"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "2086": {
    "tce": "2086",
@@ -535,7 +581,9 @@
     "EMENDA ANULADA: no e-Pública o registro desta emenda está com situação \"Impedida\". Motivo: Anulado Decreto 12.543/2026. O valor previsto é mostrado apenas como referência e não entra nos totais de Valor Previsto e Saldo do índice. (Registrado automaticamente pelo bot em 16/11/2026.)"
    ],
    "empenhos": [],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": "Anulado Decreto 12.543/2026",
+   "data_impedimento": "2026-11-10"
   },
   "1072": {
    "tce": "1072",
@@ -571,7 +619,9 @@
     "1465",
     "1365"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1099": {
    "tce": "1099",
@@ -627,7 +677,9 @@
     "1423",
     "1421"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1029": {
    "tce": "1029",
@@ -650,7 +702,9 @@
     "8810",
     "8598"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1070": {
    "tce": "1070",
@@ -669,7 +723,9 @@
     "EMENDA ANULADA: no e-Pública o registro desta emenda está com situação \"Impedida\" desde 31/08/2026, com o motivo \"anulada\" conforme Decreto 12.437/2026. Nenhum empenho foi emitido. O valor previsto é mostrado apenas como referência e não entra nos totais de Valor Previsto e Saldo do índice."
    ],
    "empenhos": [],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": "Anulação conforme decreto 12.437/2026",
+   "data_impedimento": "2026-08-31"
   },
   "1129": {
    "tce": "1129",
@@ -687,7 +743,9 @@
     "Emenda nova, identificada na re-varredura de 05/10/2026. Cadastrada no e-Pública como emenda municipal nº 1129 (código de origem 10818, despesa 1002 — Secretaria de Esportes e Lazer, função 27 Desporto e Lazer), com o mesmo beneficiário e o mesmo valor (R$ 12.000,00) da emenda 1070, que foi anulada pelo Decreto 12.437/2026 em 31/08/2026. Aparenta ser a substituição da emenda 1070 (inferência a partir dos dados cadastrados, não confirmada em documento oficial). Nenhum empenho emitido até o momento da consulta."
    ],
    "empenhos": [],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1088": {
    "tce": "1088",
@@ -712,7 +770,9 @@
     "4368",
     "4366"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1097": {
    "tce": "1097",
@@ -732,7 +792,9 @@
    "empenhos": [
     "8326"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1105": {
    "tce": "1105",
@@ -752,7 +814,9 @@
     "4000",
     "2676"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1015": {
    "tce": "1015",
@@ -787,7 +851,9 @@
     "4169",
     "4153"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1047": {
    "tce": "1047",
@@ -805,7 +871,9 @@
     "EMENDA ANULADA: no e-Pública o registro desta emenda está com situação \"Impedida\" desde 14/09/2026, com o motivo \"anulada\" conforme Decreto 12.461/2026. Nenhum empenho foi emitido. O valor previsto é mostrado apenas como referência e não entra nos totais de Valor Previsto e Saldo do índice."
    ],
    "empenhos": [],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": "ANULADA CONFORME DECRETO 12.461/2026.",
+   "data_impedimento": "2026-09-14"
   },
   "1061": {
    "tce": "1061",
@@ -837,7 +905,9 @@
     "5831",
     "4017"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1062": {
    "tce": "1062",
@@ -863,7 +933,9 @@
     "2562",
     "2559"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1075": {
    "tce": "1075",
@@ -881,7 +953,9 @@
    "empenhos": [
     "7369"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1076": {
    "tce": "1076",
@@ -917,7 +991,9 @@
     "5123",
     "4373"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1077": {
    "tce": "1077",
@@ -946,7 +1022,9 @@
     "3897",
     "3807"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1078": {
    "tce": "1078",
@@ -966,7 +1044,9 @@
     "10785",
     "8284"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1083": {
    "tce": "1083",
@@ -984,7 +1064,9 @@
     "EMENDA ANULADA: no e-Pública o registro desta emenda está com situação \"Impedida\" desde 14/09/2026, com o motivo \"anulada\" conforme Decreto 12.461/2026. Nenhum empenho foi emitido. O valor previsto é mostrado apenas como referência e não entra nos totais de Valor Previsto e Saldo do índice."
    ],
    "empenhos": [],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": "ANULADA CONFORME DECRETO 12.461/2026.",
+   "data_impedimento": "2026-09-14"
   },
   "1116": {
    "tce": "1116",
@@ -1009,7 +1091,9 @@
     "6637",
     "5694"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1003": {
    "tce": "1003",
@@ -1029,7 +1113,9 @@
    "empenhos": [
     "8809"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1016": {
    "tce": "1016",
@@ -1047,7 +1133,9 @@
    "empenhos": [
     "9167"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1033": {
    "tce": "1033",
@@ -1065,7 +1153,9 @@
    "empenhos": [
     "9445"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1055": {
    "tce": "1055",
@@ -1083,7 +1173,9 @@
    "empenhos": [
     "8106"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1056": {
    "tce": "1056",
@@ -1103,7 +1195,9 @@
    "empenhos": [
     "8943"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1071": {
    "tce": "1071",
@@ -1121,7 +1215,9 @@
    "empenhos": [
     "8945"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1073": {
    "tce": "1073",
@@ -1139,7 +1235,9 @@
    "empenhos": [
     "9446"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1079": {
    "tce": "1079",
@@ -1159,7 +1257,9 @@
    "empenhos": [
     "8944"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1106": {
    "tce": "1106",
@@ -1183,7 +1283,9 @@
     "2499",
     "1766"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1110": {
    "tce": "1110",
@@ -1199,7 +1301,9 @@
    "id_epublica": 222,
    "observacoes": [],
    "empenhos": [],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1113": {
    "tce": "1113",
@@ -1217,7 +1321,9 @@
    "empenhos": [
     "9168"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1123": {
    "tce": "1123",
@@ -1235,7 +1341,9 @@
    "empenhos": [
     "8806"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   },
   "1125": {
    "tce": "1125",
@@ -1255,7 +1363,9 @@
    "empenhos": [
     "10949"
    ],
-   "totais_epublica": null
+   "totais_epublica": null,
+   "motivo_impedimento": null,
+   "data_impedimento": null
   }
  },
  "empenhos": {
@@ -18541,5 +18651,62 @@
   "2057",
   "2071"
  ],
- "ultima_alteracao": "2026-12-01T18:34:02"
+ "ultima_alteracao": "2026-12-01T18:34:02",
+ "historicos": {
+  "2041": "0d50a1603aa4a431ccd2",
+  "2003": "e8935793a767e677f235",
+  "2031": "1a26ca5c4193e453f0bd",
+  "2037": "b59252f507e52a3d44c6",
+  "2045": "6091cf2888662ceed0ee",
+  "2062": "de1d3b53533cc0739289",
+  "2007": "8634224b75dfd1adb210",
+  "2011": "ad6e32597b7a33e7a94d",
+  "2028": "012b4f7e47ff891e0bf2",
+  "2030": "067e01bf087c6b19c094",
+  "2060": "8be3f6fbf0dcdd33c7b9",
+  "2064": "fcc86c742cbdc917e243",
+  "2076": "33e4ae9b35a34f30e972",
+  "2077": "7146e38503f419ae7727",
+  "2078": "6c78890f2e49df4d9990",
+  "2001": "8bbc9fd8b7508568bcea",
+  "2006": "081c69745332a91aa111",
+  "2008": "4f3948ed6c700e81b9c0",
+  "2021": "786178e3f7d537e50f20",
+  "2049": "ed36bf97cfa74dda0a97",
+  "2050": "64e4b31c109b9095f9ab",
+  "2052": "e227fc95d8b54975a3c8",
+  "2075": "4e5a6ba77343abaa3d44",
+  "2086": "d2ccd4eec2fdde22ba48",
+  "1072": "ba6f3f19757fbdf79604",
+  "1099": "53b3683eeaf2891e083f",
+  "1029": "a9a632b79f9154733c77",
+  "1070": "46933312470d572988aa",
+  "1088": "d524fb21d8a11fe6b25f",
+  "1097": "3423f9d4c622412621be",
+  "1105": "330a4d882dcf71b894d5",
+  "1129": "d8e0b4abf9138531737a",
+  "1015": "a91896cc1b346a51b142",
+  "1047": "e0016b1ea6d141618bb5",
+  "1061": "a1eb903af6207816c23c",
+  "1062": "d1ff10dadc06f9fa4adb",
+  "1075": "f19f33ca1fdd630a38dd",
+  "1076": "b608a6e49addb82a2441",
+  "1077": "307f4d91b1468991bc38",
+  "1078": "6b248d6b26e563305fa2",
+  "1083": "fd15465cfc7084609095",
+  "1116": "67f63c1668b03d22e05c",
+  "1003": "9e9253fd3aa2b9fc831a",
+  "1016": "fad5935bc0f6b5020912",
+  "1033": "7b8bec42727019dd2e79",
+  "1055": "aff5fb1dbbc28ac6bc4f",
+  "1056": "969a154aa7b015408b5c",
+  "1071": "35dd0c2e10ffaaf1007a",
+  "1073": "c9eba7c2ec9180b50a6f",
+  "1079": "451247a03985fdad13e4",
+  "1106": "db2e0f7875e7fe9cd75a",
+  "1110": "5a27dea8175904f70177",
+  "1113": "2e512fee239131e45327",
+  "1123": "34f8198d95224755bc36",
+  "1125": "45719f310de859663f5c"
+ }
 }
